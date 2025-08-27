@@ -1,0 +1,2 @@
+/* Scene 1 has CSS-driven animations only */
+.scene1-content{display:grid;place-items:center;height:100%;}

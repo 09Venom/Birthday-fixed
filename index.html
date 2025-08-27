@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/scene1.css">
+  <link rel="stylesheet" href="css/scene2.css">
+  <link rel="stylesheet" href="css/scene3.css">
+  <link rel="stylesheet" href="css/scene4.css">
+</head>
+<body>
+  <!-- Radios to control scenes -->
+  <input type="radio" id="scene1" name="scene" class="scene-radio" checked>
+  <input type="radio" id="scene2" name="scene" class="scene-radio">
+  <input type="radio" id="scene3" name="scene" class="scene-radio">
+  <input type="radio" id="scene4" name="scene" class="scene-radio">
+
+  <!-- Navigation buttons -->
+  <div class="surprise-controls">
+    <button id="prevBtn" class="surprise-button">⏮️</button>
+    <button id="nextBtn" class="surprise-button">⏭️</button>
+  </div>
+
+  <!-- Scene 1 -->
+  <div id="scene1-container">
+    <div class="scene1-content">
+      <h1>🎉 Happy Birthday 🎉</h1>
+      <button class="surprise-button" onclick="document.getElementById('scene2').checked = true; window.dispatchEvent(new Event('scenechange'));">Surprise!</button>
+    </div>
+  </div>
+
+  <!-- Scene 2 -->
+  <div id="scene2-container">
+    <div class="cake-scene">
+      <div class="background"></div>
+      <div class="birthday-message">🎂 Make a Wish! 🎂</div>
+      <div class="cake">
+        <div class="layer layer-bottom"></div>
+        <div class="layer layer-middle"></div>
+        <div class="layer layer-top"></div>
+        <div class="icing"></div>
+        <div class="candle"><div class="flame"></div></div>
+      </div>
+      <canvas id="sparkles-scene2"></canvas>
+    </div>
+  </div>
+
+  <!-- Scene 3 -->
+  <div id="scene3-container">
+    <canvas id="sparkles-scene3"></canvas>
+    <div class="carousel">
+      <div class="carousel-item"><div class="carousel-box"><div class="num">1</div><div class="title">🌹</div></div></div>
+      <div class="carousel-item"><div class="carousel-box"><div class="num">2</div><div class="title">💖</div></div></div>
+      <div class="carousel-item"><div class="carousel-box"><div class="num">3</div><div class="title">🎁</div></div></div>
+    </div>
+    <button class="intention-btn">Next 🎯</button>
+    <button id="prevFrom3" class="surprise-button previous-btn">⬅️ Back</button>
+  </div>
+
+  <!-- Scene 4 -->
+  <div id="scene4-container">
+    <header class="page4-header"><h1>💌 Birthday Messages</h1></header>
+    <div class="page4-container">
+      <ul class="page4-ul"></ul>
+      <div class="page4-border"></div>
+      <div class="page4-controls">
+        <button aria-label="Previous message">⬆️</button>
+        <button aria-label="Next message">⬇️</button>
+      </div>
+    </div>
+    <button class="back-btn">⬅️ Back</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/navigation.js"></script>
+  <script src="js/scene1.js"></script>
+  <script src="js/scene2.js"></script>
+  <script src="js/scene3.js"></script>
+  <script src="js/scene4.js"></script>
+  <!-- JS Files -->
+  <script src="js/navigation.js"></script>
+  <script src="js/scene1.js"></script>
+  <script src="js/scene2.js"></script>
+  <script src="js/scene3.js"></script>
+  <script src="js/scene4.js"></script>
+</body>
+</html>
